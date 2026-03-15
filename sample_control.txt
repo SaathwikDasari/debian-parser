@@ -1,0 +1,12 @@
+Source: lintian-brush
+Maintainer: Jelmer Vernooĳ <jelmer@debian.org>
+Section: devel
+
+Package: lintian-brush
+Architecture: all
+Depends: python3, git
+Description: tool for fixing Debian package issues
+
+Package: lintian-brush-doc
+Architecture: all
+Description: documentation for lintian-brush
